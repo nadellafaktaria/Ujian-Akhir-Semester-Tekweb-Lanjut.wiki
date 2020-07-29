@@ -135,22 +135,49 @@ Untuk dapat menampilkan data ke user interface dapat dilakukan langkah sebagai b
 **Membuat fungsi insert data**
 
   * Bukalah file api.service.ts dan buat fungsi simpan() sebagai berikut ;
+
+
   * Selanjutnya tambahkan code di tambah-pengunjung.component.ts sebagai berikut ;
-  * Kemudian jika sudah tambahkan code dalam tambah-pengunjung.component.html sebagai berikut ;
+
+
+  * Kemudian jika sudah tambahkan
+    <img width="756" alt="24" src="https://user-images.githubusercontent.com/62317603/88761185-d4952600-d198-11ea-826e-1ed8d7a31ae1.PNG">code dalam tambah-pengunjung.component.html sebagai berikut ;
   
-**Membuat fungsi edit data**
+**Membuat fungsi edit data**   
 
   * Bukalah kembali api.service.ts dan tambahkan fungsi ubah sebagai berikut ;
+
+   <img width="753" alt="21" src="https://user-images.githubusercontent.com/62317603/88761010-77997000-d198-11ea-9ca8-bd350bdcca76.PNG">
+
   * Kemudian tambahkan fungsi edit dalam file aplikasi.component.ts sebagai berikut ;
+
+    <img width="756" alt="24" src="https://user-images.githubusercontent.com/62317603/88761185-d4952600-d198-11ea-826e-1ed8d7a31ae1.PNG">
+
   * Tambahkan trigger click di aplikasi.component.html sebagai berikut ;
+    
+    <img width="852" alt="23" src="https://user-images.githubusercontent.com/62317603/88761244-f0003100-d198-11ea-91b6-6339c35484b4.PNG">
+
   * Selanjutnya buka tambah-pengunjung.component.ts sebagai berikut ;
+
+    <img width="852" alt="23" src="https://user-images.githubusercontent.com/62317603/88761244-f0003100-d198-11ea-91b6-6339c35484b4.PNG">
+
 
 **Membuat fungsi hapus data**
 
   * Bukalah kembali api.service.ts dan tambahkan fungsi hapus sebagai berikut ;
+    
+    <img width="733" alt="27" src="https://user-images.githubusercontent.com/62317603/88761742-ed520b80-d199-11ea-8648-f76667b0e00d.PNG">
+
   * Tambahkan fungsi hapus dalam file aplikasi.component.ts sebagai berikut ;
+
+    <img width="708" alt="28" src="https://user-images.githubusercontent.com/62317603/88761748-f04cfc00-d199-11ea-95ef-403ae93977c6.PNG">
+
   * Berikutnya tambahkan trigger click di aplikasi.component.html sebagai berikut ;
-  
+
+    <img width="915" alt="29" src="https://user-images.githubusercontent.com/62317603/88761754-f511b000-d199-11ea-87d7-26e82e382f28.PNG">
+
+
+maaf pak sebelumnya jika kerja saya kurang memuaskan saya udah mentok sampe sini maaf jika banyak yang kuatang. mungkin diluar pembelajaran saya bakal berusaha lagi.
 TERIMAKASIH:)
 
 
